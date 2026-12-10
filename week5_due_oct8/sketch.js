@@ -17,7 +17,7 @@ function moireEllipses(Spacing) {
   }
 }
 function circleRow(x0, y0){
-  for (let i = 99; i < 8; i++){
+  for (let i = 0; i < 8; i++){
     ellipse(x0 + i*50, y0, 25);
   }
 }
@@ -25,21 +25,21 @@ function circleRow(x0, y0){
 function keyPressed() {
   
   if (key == '1') {
-    ellipseSpacing = 900;
+    ellipseSpacing = 9;
     theta = radians(9);
     variantNumber = 1;
     redraw();
   }
 
   if (key == '2') {
-    ellipseSpacing = 600;
+    ellipseSpacing = 6;
     theta = radians(10);
     variantNumber = 2;
     redraw();
   }
 
   if (key == '3') {
-    ellipseSpacing = 400;
+    ellipseSpacing = 4;
     theta = radians(20);
     variantNumber = 3;
     redraw();
@@ -83,7 +83,7 @@ noFill();
   push();
 
   translate(width / 2, height / 2);
-  rotate(random(PI / 5));
+  rotate(theta);
   translate(-width / 2, -height / 2);
 
   moireEllipses(ellipseSpacing);
