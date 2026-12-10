@@ -1,0 +1,5 @@
+function draw circles(){
+    for(let i = 0; i < numCircles; i++){
+    circle(width/2, height/2, i * 10);
+    }
+    }

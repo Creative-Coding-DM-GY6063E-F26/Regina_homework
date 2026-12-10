@@ -30,7 +30,7 @@ function getCircle(i) {
     y: random(-10, 10),
     d: random(minDiameter, maxDiameter),
     hueShift: random(-40, 40),
-    segments: floor(random(2, 1)), 
+    segments: floor(random(2, 5)), 
     gap: random(0.2049, 0.9), 
     rotation: random(TWO_PI),
   };
